@@ -15,6 +15,24 @@ problem, include the smallest synthetic CSV and schema that reproduce it,
 the exact options, expected output and actual exit status. Preserve quoting,
 blank lines and line endings when they affect the result.
 
+## Smoke-test the installed CLI
+
+From the checkout root, use a development environment with pip and venv:
+
+```sh
+python -m pip install "setuptools>=77"
+python tests/smoke_installed.py
+```
+
+Skip the first command if the build tools are already installed. The smoke
+test itself works offline. It builds a wheel, installs it in a fresh virtual
+environment and runs that environment's `csv-compass` command from a temporary
+directory outside the checkout with `PYTHONPATH` removed.
+
+The test checks the orders profile, a valid shipment file (exit 0) and the
+invalid file (exit 1, five diagnostics and a summary). A passing test exits
+0. CI runs it separately from unit tests on both Linux and Windows.
+
 ## Reviewing changes
 
 - Keep physical record tracking in `reader.py` shared by both modes.
