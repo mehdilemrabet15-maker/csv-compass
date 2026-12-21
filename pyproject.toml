@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "csv-compass"
-version = "0.1.0"
-description = "Local streaming CSV profiles for Python and the command line"
+version = "1.0.0"
+description = "Profile and validate local CSV files in one pass"
 readme = "README.md"
 requires-python = ">=3.10"
 license = "MIT"

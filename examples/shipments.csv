@@ -1,0 +1,3 @@
+shipment_id,dispatch_date,packages,weight_kg,insured
+SHP-0041,2024-02-29,3,12.75,true
+SHP-0042,2024-03-01,1,,false

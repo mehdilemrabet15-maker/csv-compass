@@ -1,0 +1,4 @@
+shipment_id,dispatch_date,packages,weight_kg,insured
+SHP-0043,2025-02-29,2,4.50,true
+SHP-0044,2025-03-01,,8.20,yes
+SHP-0045,2025-03-02,1,1.75

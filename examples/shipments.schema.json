@@ -1,0 +1,9 @@
+{
+  "columns": [
+    {"name": "shipment_id", "type": "string", "required": true},
+    {"name": "dispatch_date", "type": "date", "required": true},
+    {"name": "packages", "type": "integer", "required": true},
+    {"name": "weight_kg", "type": "number"},
+    {"name": "insured", "type": "boolean", "required": true}
+  ]
+}

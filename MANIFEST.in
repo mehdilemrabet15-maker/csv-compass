@@ -1,0 +1,2 @@
+include examples/orders.csv examples/regions.csv
+include examples/shipments.csv examples/shipments-invalid.csv examples/shipments.schema.json
