@@ -1,8 +1,8 @@
 # Changelog
 
-## 1.0.0 (unreleased)
+## 1.0.0
 
-Proposed tag `v1.0.0`. Requires Python 3.10 or newer.
+Tag `v1.0.0`. Requires Python 3.10 or newer.
 
 - Validate CSV files with an ordered JSON column schema using `--schema`
   or the Python `validate` iterator.
